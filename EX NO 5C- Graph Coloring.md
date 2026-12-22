@@ -26,8 +26,8 @@ To write a Java program to determine whether N radio towers can be assigned at m
 ```java
 /*
 Program to implement Graph Coloring
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 
 import java.util.*;
