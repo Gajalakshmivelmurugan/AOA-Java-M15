@@ -28,8 +28,8 @@ To write a Java program to find the **Minimum Spanning Tree (MST)** of a weighte
 ```java
 /*
 Program to implement Minimum Spanning Tree
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 
 import java.util.*;
