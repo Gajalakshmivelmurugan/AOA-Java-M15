@@ -26,8 +26,8 @@ A valid assignment is always guaranteed because no garden has more than 3 neighb
 ```java
 /*
 Program to implement Flower Planting
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 
 import java.util.*;
